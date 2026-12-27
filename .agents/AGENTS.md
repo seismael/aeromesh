@@ -19,6 +19,9 @@ AeroMesh is a versioned configuration and approved-release layer on LangChain De
 - Run `pytest packages/aero/tests -q` before claiming completion. Also exercise actual MCP transport, package installations and relevant container tests for changes to those boundaries.
 - Record exact verification results and explicitly identify unavailable live/provider/container checks. Do not label skipped checks as passed.
 - Cite concrete file paths. Keep communication concise and focused on behavior and evidence.
+- **Zero-Chatter & Complete Delivery**: Emit no conversational filler or preambles. Implement all required schema validations, service logic, and regression tests completely without placeholders or workarounds.
+- **Mutation Exactness (RFC-0018)**: Immediately before editing an existing file, read the exact target line range on disk and use its verbatim bytes as the replacement anchor. Write new files once; never write-then-edit.
+- **Workspace Hygiene**: Keep the repository root clean of scratch scripts or temporary artifacts; isolate all test files in `tmp_path`.
 
 ## Source layout
 
